@@ -30,7 +30,7 @@ export function Hero() {
       y: {
         duration: 3 + delay,
         repeat: Infinity,
-        repeatType: "reverse",
+        repeatType: "reverse" as const,
         ease: "easeInOut",
       }
     }
