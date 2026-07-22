@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ArrowRight, Code, PenTool, Database, Lightbulb, ChevronDown } from 'lucide-react'
+import { ArrowRight, Code, PenTool, Database, Lightbulb } from 'lucide-react'
 
 export function Hero() {
   const scrollTo = (id: string) => {
@@ -20,7 +20,7 @@ export function Hero() {
     visible: {
       opacity: 1,
       y: 0,
-      transition: { duration: 0.9, ease: [0.25, 0.4, 0.25, 1] }
+      transition: { duration: 0.8, ease: [0.25, 0.4, 0.25, 1] as const }
     }
   }
 
@@ -31,7 +31,7 @@ export function Hero() {
         duration: 3 + delay,
         repeat: Infinity,
         repeatType: "reverse" as const,
-        ease: "easeInOut",
+        ease: "easeInOut" as const,
       }
     }
   });
